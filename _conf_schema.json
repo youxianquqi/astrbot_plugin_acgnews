@@ -1,0 +1,26 @@
+{
+  "enable_scheduled_push": {
+    "description": "是否启用每周二9:00定时推送",
+    "type": "bool",
+    "default": false
+  },
+  "push_time": {
+    "description": "推送时间（24小时制，格式HH:MM）",
+    "type": "string",
+    "default": "09:00"
+  },
+  "push_day": {
+    "description": "推送日期",
+    "type": "string",
+    "default": "tuesday",
+    "options": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+  },
+  "target_sessions": {
+    "description": "推送目标会话ID列表，为空则推送到所有会话",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "default": []
+  }
+}

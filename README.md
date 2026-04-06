@@ -1,14 +1,45 @@
-# astrbot-plugin-helloworld
+# ACGNews - AstrBot B站周刊插件
 
-AstrBot 插件模板 / A template plugin for AstrBot plugin feature
+B站各系列最新视频标题获取插件，支持定时推送功能。
 
-> [!NOTE]
-> This repo is just a template of [AstrBot](https://github.com/AstrBotDevs/AstrBot) Plugin.
-> 
-> [AstrBot](https://github.com/AstrBotDevs/AstrBot) is an agentic assistant for both personal and group conversations. It can be deployed across dozens of mainstream instant messaging platforms, including QQ, Telegram, Feishu, DingTalk, Slack, LINE, Discord, Matrix, etc. In addition, it provides a reliable and extensible conversational AI infrastructure for individuals, developers, and teams. Whether you need a personal AI companion, an intelligent customer support agent, an automation assistant, or an enterprise knowledge base, AstrBot enables you to quickly build AI applications directly within your existing messaging workflows.
+## 功能特性
 
-# Supports
+- 获取科技补全系列最新视频
+- 获取ACG周讯系列最新视频
+- 获取游戏圈子周报系列最新视频
+- 获取二游周报系列最新视频
+- 一键获取所有系列最新视频
+- 定时推送功能（每周二9:00自动推送）
 
-- [AstrBot Repo](https://github.com/AstrBotDevs/AstrBot)
-- [AstrBot Plugin Development Docs (Chinese)](https://docs.astrbot.app/dev/star/plugin-new.html)
-- [AstrBot Plugin Development Docs (English)](https://docs.astrbot.app/en/dev/star/plugin-new.html)
+## 指令列表
+
+| 指令 | 功能 |
+|------|------|
+| `/acgall` | 获取所有系列最新视频 |
+| `/acgpush` | 查看/设置定时推送状态 |
+
+## 定时推送
+
+发送 `/acgpush` 可查看当前定时推送状态，支持开启/关闭按钮。
+
+### 管理面板配置
+
+在插件管理页面可以配置以下选项：
+
+- `enable_scheduled_push`: 是否启用定时推送
+- `push_time`: 推送时间（默认09:00）
+- `push_day`: 推送日期（默认tuesday）
+- `target_sessions`: 推送目标会话列表
+
+## 安装依赖
+
+本插件依赖以下Python库：
+
+```
+requests
+```
+
+## 开发者文档
+
+- [AstrBot 插件开发指南](https://docs.astrbot.app/dev/star/plugin-new.html)
+- [AstrBot GitHub](https://github.com/AstrBotDevs/AstrBot)
